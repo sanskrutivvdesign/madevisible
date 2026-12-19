@@ -62,7 +62,7 @@ a{color:inherit}
 
 <main id="main">
 <style>
-.hero{position:relative;height:calc(100vh + 36px);height:calc(100svh + 36px);min-height:620px;background:#C8D3B4 url(img/leaf.jpg) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 20px 36px;text-align:center;color:var(--cream);overflow:hidden}
+.hero{position:relative;height:calc(100vh + 36px);height:calc(100svh + 36px);min-height:620px;background:#C8D3B4 url(leaf.jpg) center/cover;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 20px 36px;text-align:center;color:var(--cream);overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(31,38,23,.28),rgba(31,38,23,.08) 70%)}
 .hero>*{position:relative}.hero>.float{position:absolute;bottom:60px}
 h1{font:500 clamp(40px,6.6vw,98px)/.98 var(--sans);letter-spacing:-.048em;text-shadow:0 2px 34px rgba(31,38,23,.25)}h1 em{font-size:1.06em}
@@ -77,7 +77,7 @@ h1{font:500 clamp(40px,6.6vw,98px)/.98 var(--sans);letter-spacing:-.048em;text-s
 <style>
 .panel{position:relative;z-index:2;margin-top:-36px;background:var(--panel);border-radius:36px 36px 0 0;padding:16px 16px 0;width:100%}
 .gap{position:relative;border-radius:20px;overflow:hidden;min-height:min(100svh,900px);display:flex;flex-direction:column;justify-content:space-between;padding:56px 48px 40px;color:var(--cream);isolation:isolate}
-.gap::before{content:"";position:absolute;inset:0;z-index:-2;background:#F3F2EC url(img/field.jpg) center bottom/cover}
+.gap::before{content:"";position:absolute;inset:0;z-index:-2;background:#F3F2EC url(field.jpg) center bottom/cover}
 .gap::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(255,255,255,0) 45%,rgba(31,38,23,.35))}
 .gap>div:first-child{color:var(--ink)}
 .gap h2{font:500 clamp(34px,5.1vw,74.8px)/.98 var(--sans);letter-spacing:-.05em;max-width:14ch}.gap h2 em{color:var(--olive)}
@@ -135,7 +135,7 @@ h1{font:500 clamp(40px,6.6vw,98px)/.98 var(--sans);letter-spacing:-.048em;text-s
 
 <style>
 .dir{position:relative;z-index:3;margin-top:-36px;min-height:100svh;border-radius:36px 36px 0 0;overflow:hidden;color:var(--cream);display:grid;grid-template-rows:1fr auto;padding:120px 0 70px;isolation:isolate}
-.dir::before{content:"";position:absolute;inset:0;z-index:-2;background:#55693A url(img/leaf.jpg) 20% center/cover;transform:scaleX(-1)}
+.dir::before{content:"";position:absolute;inset:0;z-index:-2;background:#55693A url(leaf.jpg) 20% center/cover;transform:scaleX(-1)}
 .dir::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(38,48,26,.15),rgba(38,48,26,.35) 60%,rgba(38,48,26,.6))}
 .dir .tr{justify-self:end;text-align:right;display:grid;justify-items:end;gap:30px;padding:0 56px}
 .dir h2{font:500 clamp(37.4px,5.44vw,85px)/.98 var(--sans);letter-spacing:-.05em;max-width:12ch;color:#F6F1E3}.dir h2 em{display:block;color:#DDE9C4}
@@ -255,6 +255,7 @@ form.sent>label,form.sent>.fa{display:none}
 .lg{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:48px;padding-top:18px;border-top:1px solid rgba(255,252,245,.12);font-size:13px;color:#8F8A76}
 @media(max-width:860px){.ftc{padding:30px 22px 22px;margin:30vh 8px 8px;min-height:0}.fg{grid-template-columns:1fr;gap:40px}.end{border-radius:28px 28px 0 0}}
 @media(max-width:520px){form{grid-template-columns:1fr}}
+.cols a{overflow-wrap:anywhere}@media(max-width:420px){.cols{grid-template-columns:1fr}}
 </style>
 <section class="end" id="end" aria-labelledby="ct-h">
 <div class="endt" aria-hidden="true"><p>Make your brand<br><em>visible.</em></p></div>
